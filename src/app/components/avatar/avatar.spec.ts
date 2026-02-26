@@ -1,18 +1,20 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Avatar } from './avatar';
+// Cambiamos 'Avatar' por 'AvatarComponent'
+import { AvatarComponent } from './avatar'; 
 
-describe('Avatar', () => {
-  let component: Avatar;
-  let fixture: ComponentFixture<Avatar>;
+describe('AvatarComponent', () => {
+  let component: AvatarComponent;
+  let fixture: ComponentFixture<AvatarComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Avatar]
+      // Aquí también debe decir AvatarComponent
+      imports: [AvatarComponent] 
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Avatar);
+    fixture = TestBed.createComponent(AvatarComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
